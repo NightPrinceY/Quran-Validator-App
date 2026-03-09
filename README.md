@@ -11,7 +11,7 @@ license: mit
 
 # Quran Recitation Validator
 
-[![HuggingFace Space](https://img.shields.io/badge/🤗%20HuggingFace-Space-yellow)](https://huggingface.co/spaces/nightprincey/quran-validator)
+[![HuggingFace Space](https://img.shields.io/badge/🤗%20HuggingFace-Space-yellow)](https://huggingface.co/spaces/NightPrince/quran-validator)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.11-blue)](https://python.org)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.104-teal)](https://fastapi.tiangolo.com)
@@ -195,3 +195,4 @@ The normalizer handles the major divergences between Uthmani and standard (Imla'
 ## License
 
 MIT — see [LICENSE](LICENSE)
+
